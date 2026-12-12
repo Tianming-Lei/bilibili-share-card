@@ -1,8 +1,9 @@
-﻿# QQ 私聊转发与 B 站分享卡片（bilibili-share-card）
+# QQ 私聊转发与 B 站分享卡片（bilibili-share-card）
 
 修复"转发 B 站视频 → AI 收到 [收到 B 站分享卡片，但未找到可识别的视频链接。]"：
 B 站卡片 JSON 解析健壮化 + 新短链域名（见根目录 `qq-main.js` 的分享卡段）+ surf 短链解析互认。
 
+> 上游与依赖 ｜ 上游 WhaleLife 主库：https://github.com/iinukami/whalelife ；QQ 插件：https://github.com/iinukami/whalelife-plugin-qq ；B 站插件（surf/bilibili）：https://github.com/iinukami/whalelife-plugin-bilibili
 ## 根因
 
 B 站分享卡的 `qqdocurl` 从 `b23.tv` 换成 `bili2233.cn`，QQ 插件（urlTarget）和 surf
