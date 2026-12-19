@@ -1,0 +1,39 @@
+{
+  "module": "bilibili-share-card",
+  "version": "2026.12.20",
+  "files": [
+    {
+      "source": "qq-main.js",
+      "path": "plugins/qq/main.js",
+      "sha256": "1f48e09ae65ce975a52a64055d81d1fb06f80b918df00c4b685b4822fa8e7f64",
+      "accept": [
+        "02b2b1d40e4adff6ef820caafee1a328aa061182428352f09b05457168bc3c9e",
+        "1f48e09ae65ce975a52a64055d81d1fb06f80b918df00c4b685b4822fa8e7f64",
+        "392e3eca38722ee57a8550028fc01840ae64ad9fa82069a17eab9cdbbb64f53d",
+        "4e32989beb62bd28c5f4ae0e057af873e6d13303e3b896e83d328ec6e73beff8",
+        "f66016999ed6245ada8a74b8b7051e2668309d79cba775f399e9ea8bf8fb3483"
+      ],
+      "create": false
+    },
+    {
+      "source": "surf-bilibili-client.ts",
+      "path": "plugins/surf/sub/bilibili/src/client.ts",
+      "sha256": "59e424dd67739b38f30cdd07e27b3cc7f9f59e4083f5f79c52366b764cb40e4b",
+      "accept": [
+        "59e424dd67739b38f30cdd07e27b3cc7f9f59e4083f5f79c52366b764cb40e4b",
+        "96385a9a8feaf19d6393f622b038535d49cb3862e3b0873c26345a45a61bfd29"
+      ],
+      "create": false
+    },
+    {
+      "source": "surf-bilibili-diagnostics.ts",
+      "path": "plugins/surf/sub/bilibili/src/diagnostics.ts",
+      "sha256": "c6f0dcc99ddb0b40a7570cdbc0577a1178ffbcc0a40b5a1727310351d0c0e883",
+      "accept": [
+        "a21a5e8e5b092c0356473d7a43f511ae0ad5e9fee7c565fb594763ab26f581f1",
+        "c6f0dcc99ddb0b40a7570cdbc0577a1178ffbcc0a40b5a1727310351d0c0e883"
+      ],
+      "create": false
+    }
+  ]
+}
