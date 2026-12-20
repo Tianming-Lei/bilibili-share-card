@@ -1,5 +1,10 @@
 # B 站分享卡片
 
+## 2026.12.20.2 更新与卸载
+
+安装后请保留本目录和鲸鱼 backups 下的安装记录。双击本包的 **卸载补丁.bat**，按编号选择匹配的安装记录，输入大写 YES 确认。自定义目录使用 PowerShell 运行 `.\remove-module.ps1 -Root '鲸鱼目录' -ComfyRoot 'ComfyUI目录'`。先关闭对应程序和守护任务，保留脚本供校验。多个包共享文件时按安装的逆序恢复。恢复前会再次备份，发现未知修改即停止。合集按整次安装还原。没有安装记录时不能自动还原手工覆盖的文件。
+
+
 适配 [QQ](https://github.com/iinukami/whalelife-plugin-qq) 与 [B 站插件](https://github.com/iinukami/whalelife-plugin-bilibili)。处理分享卡片及短链。保留与 qq-chat-polish 相同的 QQ 主文件。安装后重载 QQ 和 surf/bilibili。
 
 ## 安装与恢复
