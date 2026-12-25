@@ -1,5 +1,13 @@
 # B 站分享卡片
 
+## 2026.12.26.1 自主汇报去重
+
+仅随机唤醒触发的 QQ 私聊汇报参与查重。普通对话、到期约定、自行安排、手动唤醒及续发不走这道检查。核对当前会话最近 72 小时内至多 8 条已行动摘要，不把历史摘要当作送达回执。
+
+按会话、账号和收件人区分，在 QQ 插件本地 random-report-receipts-v1.json 保存最近 36 小时内至多 96 条成功汇报的时间及指纹，过期记录在后续成功写入时淘汰。不保存原文或账号明文。更新前已发送的消息无法补建指纹。相似度判断可能漏判或误判。原有投递账本仍处理同一动作的重试。缓存写入失败时保留本次发送结果，跨进程去重可能不生效。
+
+适配 QQ 0.26.0 与[自主性插件 0.6.3](https://github.com/iinukami/whalelife-plugin-autonomy)。没有自主插件时跳过对应文件，去重功能需两个插件配套。安装后重开鲸鱼。QQ 文字包、B 站卡片包与合集使用相同文件，保留安装记录以便按逆序卸载。
+
 ## 2026.12.20.3 功能实测
 
 修复 QQ 群接收到 B 站分享卡片时丢失视频链接的问题。复用私聊的卡片解析与外部资料标识，验证 JSON、Ark 和 share 进入群聊后的公开视频查询。与 qq-chat-polish 共享同一份 QQ 主文件。
@@ -32,3 +40,4 @@ manifest.json 列出源文件、安装位置和已知版本哈希。发现未知
 | qq-main.js | plugins/qq/main.js |
 | surf-bilibili-client.ts | plugins/surf/sub/bilibili/src/client.ts |
 | surf-bilibili-diagnostics.ts | plugins/surf/sub/bilibili/src/diagnostics.ts |
+| autonomy-runtime.ts | plugins/autonomy/src/runtime.ts |
