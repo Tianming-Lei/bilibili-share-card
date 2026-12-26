@@ -1,12 +1,13 @@
 {
   "module": "bilibili-share-card",
-  "version": "2026.12.26.2",
+  "version": "2026.12.26.3",
   "files": [
     {
       "source": "qq-main.js",
       "path": "plugins/qq/main.js",
-      "sha256": "9b8694f83427876491a2b1c3ceb22ccf390dea7a1d67874b8d57bfdab5c1e031",
+      "sha256": "368b597e25b702519eeb62f92f28eefe3e56230b611e45e167c842974b461f06",
       "accept": [
+        "368b597e25b702519eeb62f92f28eefe3e56230b611e45e167c842974b461f06",
         "9b8694f83427876491a2b1c3ceb22ccf390dea7a1d67874b8d57bfdab5c1e031",
         "2c79b08e08342114978845df505a4d43cacdfb2468b864e13d20a6f1e7fbc602",
         "7e22467004599b5a62f542277d9c110895ef277f5c9d416c8a14d929e1701ec4",
@@ -63,6 +64,16 @@
       "create": false,
       "optionalBase": "plugins/autonomy/src/runtime.ts",
       "sha256": "1c9ea5979bfb52532d84b6ace886d3c69569f7852b323d25cfce0eb4a0f8e0b4"
+    },
+    {
+      "path": "plugins/surf/sub/bilibili/src/page.ts",
+      "source": "surf-bilibili-page.ts",
+      "accept": [
+        "a2ce25ea3cf6454352b282aa9e86ee22620ea43fec880bf8097ec5d8c5e27a29",
+        "a4720820aa053b6bad2634b6318f368fbe49466c2be589813e804a47565c4941"
+      ],
+      "create": false,
+      "sha256": "a2ce25ea3cf6454352b282aa9e86ee22620ea43fec880bf8097ec5d8c5e27a29"
     }
   ]
 }
